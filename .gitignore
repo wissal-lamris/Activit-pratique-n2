@@ -1,0 +1,17 @@
+# Jeu de données MNIST (téléchargé automatiquement à la première exécution)
+data/
+
+# Modèles PyTorch entraînés
+*.pth
+*.pt
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Points de sauvegarde Jupyter
+.ipynb_checkpoints/
+
+# Environnements virtuels
+.venv/
+venv/
